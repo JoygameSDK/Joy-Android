@@ -1,0 +1,182 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@color/red"
+    android:layout_height="match_parent" >
+
+    <Button
+        android:id="@+id/btnVaoGame"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@drawable/bg_btn_selector"
+        android:paddingBottom="10dp"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:paddingTop="10dp"
+        android:text="Vào Game"
+        android:textColor="@color/white"
+        android:textSize="21sp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:background="@mipmap/bg" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:gravity="top|center_horizontal"
+            android:orientation="vertical" >
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp">
+                <TextView
+                    android:id="@+id/txt_uID"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_gravity="center"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    android:padding="5dp" />
+
+                <ImageButton
+                    android:id="@+id/btn_logout"
+                    android:layout_alignParentLeft="true"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@color/white"
+                    android:src="@mipmap/ic_logout"
+                    android:padding="10dp"/>
+            </RelativeLayout>
+
+            <EditText
+                android:id="@+id/txt_product_id"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:background="@drawable/edittext_border"
+                android:autofillHints="enter your ProductID"
+                android:inputType="text"
+                android:padding="10dp"
+                android:text="con.thieunutienhoa.idle.joy.pack1"
+                tools:ignore="LabelFor" />
+
+            <EditText
+                android:id="@+id/txt_product_amount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:background="@drawable/edittext_border"
+                android:autofillHints="enter your ProductID"
+                android:inputType="text"
+                android:padding="10dp"
+                android:text="22000"
+                tools:ignore="LabelFor" />
+
+            <Button
+                android:id="@+id/btn_payment_iap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/red"
+                android:gravity="left|center"
+                android:padding="10dp"
+                android:text="(1)  Payment IAP"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btn_tracking_gamer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/gray"
+                android:gravity="left|center"
+                android:padding="10dp"
+                android:text="(2)  Tracking AF"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btn_enter_game"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/gray"
+                android:gravity="left|center"
+                android:padding="10dp"
+                android:text="(3)  Enter Game"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btn_update_info"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/gray"
+                android:gravity="left|center"
+                android:padding="10dp"
+                android:text="(3)  Update Info"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btn_permission"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="30dp"
+                android:layout_marginRight="30dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/com_facebook_button_background_color"
+                android:gravity="left|center"
+                android:padding="10dp"
+                android:text="(3)  Request Permission"
+                android:textColor="@color/white"
+                android:visibility="visible"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <ScrollView
+        android:id="@+id/layout_iap"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:background="@color/black_overlay" >
+
+        <LinearLayout
+            android:id="@+id/layout_iap_button"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_alignParentBottom="true"
+            android:background="@color/white"
+            android:gravity="top|center"
+            android:layout_marginVertical="5dp"
+            android:orientation="vertical"
+            android:padding="20dp" >
+
+            <Button
+                android:id="@+id/btn_iap_cancel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:gravity="center"
+                android:text="Cancel"
+                android:textSize="19dp"
+                android:textColor="@color/red" />
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

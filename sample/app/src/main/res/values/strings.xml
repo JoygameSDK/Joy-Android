@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SDKLab_demo</string>
+    <string name="facebook_app_id" translatable="false">1369764530629519</string>
+    <string name="facebook_app_scheme" translatable="false">fb1369764530629519</string>
+    <string name="fb_login_protocol_scheme" translatable="false">1369764530629519</string>
+    <string name="facebook_client_token" translatable="false">7c60223b03479910616f0ec87d516780</string>
+</resources>

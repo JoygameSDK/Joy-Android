@@ -1,0 +1,9 @@
+{
+  "client_id": "b17hiepkhach",
+  "af_app_id": "",
+  "af_dev_key": "VeE9A6uoCqwcNREh8AcZjc",
+  "sdk_language": "vi",
+  "only_quick_login": "no",
+  "version_check": true,
+  "show": ["fb", "gg", "quick"]
+}

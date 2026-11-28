@@ -1,0 +1,16 @@
+<resources>
+	<color name="colorPrimary">#000606</color>
+	<color name="colorPrimaryDark">#0e0e0e</color>
+	<color name="colorAccent">#FF4081</color>
+
+    <color name="black">#000000</color>
+    <color name="black_overlay">#66000000</color>
+    <color name="green">#1FBA23</color>
+    <color name="white">#ffffff</color>
+	<color name="gray">#393536</color>
+	<color name="blue">#0523D0</color>
+	<color name="yellow">#D79015</color>
+	<color name="brown">#268CAC</color>
+	<color name="white_overlay">#55cdcdcd</color>
+	<color name="red">#B22500</color>
+</resources>

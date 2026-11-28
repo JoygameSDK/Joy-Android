@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "380833556534",
+    "project_id": "langnhangia-22eb3",
+    "storage_bucket": "langnhangia-22eb3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:380833556534:android:fa3e3c6b6adc6ea9a51097",
+        "android_client_info": {
+          "package_name": "com.langnhangia.mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "380833556534-jskd0kaiduvpnaplaf0qc36en9ffpu0b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzmX6dsv_FMx-6-Hic-ars6K9a4WblG1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "380833556534-jskd0kaiduvpnaplaf0qc36en9ffpu0b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
