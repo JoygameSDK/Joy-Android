@@ -4,6 +4,6 @@
   "af_dev_key": "VeE9A6uoCqwcNREh8AcZjc",
   "sdk_language": "vi",
   "only_quick_login": "no",
-  "version_check": true,
+  "fone_verify_auto": "no",
   "show": ["fb", "gg", "quick"]
 }
