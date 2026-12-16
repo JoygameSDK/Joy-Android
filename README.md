@@ -104,6 +104,7 @@ dependencies {
 
     implementation 'androidx.browser:browser:1.8.0'
     // extensions library for Play In-App Review:
+    implementation 'androidx.webkit:webkit:1.12.1'
     implementation 'com.google.android.play:review:2.0.2'
     //...
 }
