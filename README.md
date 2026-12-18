@@ -196,12 +196,13 @@ To properly configure Facebook Login and JoySDK, update your res/values/strings.
 
 ```mermaid
 graph TD;
-    A(Start) --> B[Initialize SDK <br>initSdk&lpar;&rpar;]
-    B --> C[Show Sign-in UI <br>showSignIn&lpar;&rpar;]
-    C --> D{Receive Callback: <br>UserListener&lpar;&rpar;}
-    D -- Success --> E[Login Successful]
-    D -- Failure --> F[Login Failed]
-    E --> G(End)
+    A(Start) --> B["Initialize SDK<br>initSdk()"]
+    B --> C["Show Sign-in UI<br>showSignIn()"]
+    C --> D{"Receive Callback:<br>UserListener"}
+    D -- "Success: onSignInInfo()" --> E[Login Successful]
+    D -- "Failure: onFail()" --> F[Login Failed]
+    E -- "Logout: onSignOut()" --> H["Logged Out<br>(clear user session)"]
+    H --> C
     F --> G(End)
 ```
 
